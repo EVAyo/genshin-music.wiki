@@ -1,5 +1,5 @@
 The app uses two custom music sheet formats, they are meant to be easy to add features to and produce a small file. They are two different formats, one for recorded songs and the other for composed songs. They are not meant to be human readable.
-
+<b>WARNING</b> The song is inside of an array because the format allows for multiple songs to be in the same file, previously this wasn't the case, so make sure that you check if the object is an array, if it is, then get the songs inside of it. 
 ## General types
 > Those are types that are used by both formats
 ```ts
