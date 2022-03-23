@@ -1,1 +1,0 @@
-If you enjoy using the app, consider to support the development [by donating](https://genshin-music.specy.app/#/Donate)
