@@ -1,4 +1,3 @@
-# Exported Music sheet format
 The app uses two custom music sheet formats, they are meant to be easy to add features to and produce a small file. They are two different formats, one for recorded songs and the other for composed songs. They are not meant to be human readable.
 
 ## General types
