@@ -49,7 +49,7 @@ An example of a column is:
 ```
 You can view an example composed song [here](https://github.com/Specy/genshin-music/blob/dev/docs/assets/Example_Composed-Wintergatan-TOWRPN.skysheet.json)
 
-# Recorded song
+## Recorded song
 ```ts
 type LayerIndex = 0 | 1 | 2 | 3 //MIGHT CHANGE TO 1 | 2 | 3 | 4
 type RecordedNote = [index:number, time:number, layer: LayerIndex]
